@@ -1,0 +1,1 @@
+{"name":"test-vuepress","private":true,"scripts":{"build":"vuepress build src"},"devDependencies":{"vuepress":"2.0.0-rc.19","@vuepress/bundler-vite":"2.0.0-rc.19","@vuepress/theme-default":"2.0.0-rc.19"}}
